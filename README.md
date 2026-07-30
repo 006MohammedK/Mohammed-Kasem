@@ -1,4 +1,4 @@
-# Mohammed Kasem's</a>'s Project Portfolio 🔐
+# Mohammed Kasem</a>'s Project Portfolio 🔐
 
 I'm passionate about Cybersecurity and I love tackling challenges through hands-on projects. Here is some of the work I’ve done!
 
